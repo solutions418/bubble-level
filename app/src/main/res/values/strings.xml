@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Level</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="reset">Reset</string>
+    <string name="cancel">Cancel</string>
+    <string name="calibrate_title">Calibrate</string>
+    <string name="calibrate_message">Put the phone on a surface you know is level (or hold its edge against one), keep it still, then tap Calibrate.\n\nThe current reading becomes 0°. Lying flat and each way of holding the phone upright are calibrated separately.</string>
+    <string name="reset_title">Reset calibration?</string>
+    <string name="reset_message">All calibration is removed and the raw sensor reading is used again.</string>
+    <string name="calibrated">Calibrated</string>
+    <string name="calibration_reset">Calibration reset</string>
+    <string name="hint_edge">Hold an edge of the phone against the surface</string>
+    <string name="hint_flat">Phone lying flat</string>
+    <string name="level">Level</string>
+    <string name="right_high">Right end is high</string>
+    <string name="left_high">Left end is high</string>
+    <string name="flat_detail">Left–right %1$s  ·  Front–back %2$s</string>
+    <string name="no_sensor">This device has no accelerometer, so it can\'t be used as a level.</string>
+</resources>
