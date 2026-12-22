@@ -27,11 +27,14 @@ import android.hardware.SensorEventListener;
 import android.hardware.SensorManager;
 import android.os.Build;
 import android.os.Bundle;
+import android.text.Html;
+import android.text.method.LinkMovementMethod;
 import android.view.Display;
 import android.view.Surface;
 import android.view.View;
 import android.view.WindowInsets;
 import android.view.WindowManager;
+import android.widget.TextView;
 import android.widget.Toast;
 
 public class MainActivity extends Activity implements SensorEventListener {
@@ -74,6 +77,8 @@ public class MainActivity extends Activity implements SensorEventListener {
             }
         }
 
+        findViewById(R.id.about).setOnClickListener(v -> showAbout());
+
         View calibrate = findViewById(R.id.calibrate);
         View reset = findViewById(R.id.reset);
         if (sensor == null) {
@@ -103,6 +108,20 @@ public class MainActivity extends Activity implements SensorEventListener {
                 })
                 .setNegativeButton(R.string.cancel, null)
                 .show());
+    }
+
+    private void showAbout() {
+        AlertDialog d = new AlertDialog.Builder(this)
+                .setTitle(R.string.app_name)
+                .setIcon(R.mipmap.ic_launcher)
+                .setMessage(Html.fromHtml(getString(R.string.about_html, BuildConfig.VERSION_NAME),
+                        Html.FROM_HTML_MODE_LEGACY))
+                .setPositiveButton(R.string.close, null)
+                .show();
+        TextView message = d.findViewById(android.R.id.message);
+        if (message != null) {
+            message.setMovementMethod(LinkMovementMethod.getInstance());
+        }
     }
 
     @Override

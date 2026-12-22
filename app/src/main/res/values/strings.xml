@@ -17,4 +17,7 @@
     <string name="left_high">Left end is high</string>
     <string name="flat_detail">Left–right %1$s  ·  Front–back %2$s</string>
     <string name="no_sensor">This device has no accelerometer, so it can\'t be used as a level.</string>
+    <string name="about">About</string>
+    <string name="close">Close</string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>A simple bubble level: hold an edge of the phone against something, or lay it flat.<br><br><a href="https://github.com/solutions418">github.com/solutions418</a><br><br>Free software under the GNU GPL v3. No ads, no tracking, no permissions.]]></string>
 </resources>
